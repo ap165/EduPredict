@@ -60,6 +60,12 @@
   if (!form) return;
 
   const $ = (id) => document.getElementById(id);
+  const formError = $("form-error");
+  const predictButton = $("predict-button");
+  const resultsState = $("results-state");
+  const resultsGrid = $("results-grid");
+  const resultsActions = $("results-actions");
+  const toast = $("toast");
   const endpointConfig = {
     cgpa: {
       path: "/api/v1/predictions/cgpa",
